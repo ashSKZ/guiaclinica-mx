@@ -21,8 +21,8 @@ Pendientes fuera del código:
 ### Rama 1: `feat/rag-base` (Hito 1, RAG básico)
 **Terminada cuando:** la CLI responde con una cita correcta (clave GPC y sección) y el CI pasa en verde.
 
-- [ ] `chore: docker-compose con postgres + pgvector`
-- [ ] `ci: github actions con ruff y pytest`
+- [x] `chore: docker-compose con postgres + pgvector`
+- [x] `ci: github actions con ruff y pytest`
 - [ ] `data: catálogo de GPC respiratorias (csv: clave, título, año, nivel) + script de descarga`
 - [ ] `feat(ingesta): extracción con pymupdf y división por secciones, con metadatos y tablas como texto`
 - [ ] `feat(db): esquema de chunks (vector + tsvector) y carga de embeddings bge-m3`
