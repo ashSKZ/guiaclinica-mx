@@ -6,6 +6,12 @@ Copiloto de consulta sobre las Guías de Práctica Clínica (GPC) del Catálogo 
 
 **Alcance del MVP:** 10–15 GPC de enfermedades respiratorias de primer y segundo nivel.
 
+**Datos:** CENETEC desapareció en 2025 y su catálogo ya no está en línea (el dominio `cenetec-difusion.com` ahora es de otro dueño). Las 12 guías de [data/gpc.csv](data/gpc.csv) se descargan de copias archivadas en la Wayback Machine (y una de gob.mx), y cada PDF se verifica con su sha256:
+
+```
+uv run python -m guiaclinica.descargar_gpc
+```
+
 ## Roadmap
 
 Tres ramas en secuencia, cada una dividida en commits. Se integran a `main` con merge commit o rebase (sin squash). Sin fechas fijas: una rama se cierra cuando se cumple su criterio de terminado.
@@ -23,7 +29,7 @@ Pendientes fuera del código:
 
 - [x] `chore: docker-compose con postgres + pgvector`
 - [x] `ci: github actions con ruff y pytest`
-- [ ] `data: catálogo de GPC respiratorias (csv: clave, título, año, nivel) + script de descarga`
+- [x] `data: catálogo de GPC respiratorias (csv: clave, título, año, nivel) + script de descarga`
 - [ ] `feat(ingesta): extracción con pymupdf y división por secciones, con metadatos y tablas como texto`
 - [ ] `feat(db): esquema de chunks (vector + tsvector) y carga de embeddings bge-m3`
 - [ ] `feat(busqueda): semántica + palabras + RRF, filtrable por guía y nivel`
