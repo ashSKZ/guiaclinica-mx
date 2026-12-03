@@ -30,7 +30,7 @@ Pendientes fuera del código:
 - [x] `chore: docker-compose con postgres + pgvector`
 - [x] `ci: github actions con ruff y pytest`
 - [x] `data: catálogo de GPC respiratorias (csv: clave, título, año, nivel) + script de descarga`
-- [ ] `feat(ingesta): extracción con pymupdf y división por secciones, con metadatos y tablas como texto`
+- [x] `feat(ingesta): extracción con pymupdf y división por secciones, con metadatos y tablas como texto`
 - [ ] `feat(db): esquema de chunks (vector + tsvector) y carga de embeddings bge-m3`
 - [ ] `feat(busqueda): semántica + palabras + RRF, filtrable por guía y nivel`
 - [ ] `feat(busqueda): re-ranking con bge-reranker-v2-m3`
